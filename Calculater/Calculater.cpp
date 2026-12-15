@@ -369,7 +369,21 @@ int precision(long double p)
 
 int main()
 {
+	char yvyan;
+	cout<<"Cinese(C) or English(E)"<<endl;
+	cin >> yvyan;
+	if (yvyan == 'C')
+	{
+	cout<<"              科学计算器              "<<endl;
+	}
+	if (yvyan == 'E')
+	{
 	cout<<"              Scientific Calculator              "<<endl;
+	}
+	if (yvyan != 'C' && yvyan != 'E')
+	{
+		cout<<"If it is not an optional language, switch to English"<<endl;
+	}
 	cout<<"**************************************"<<endl;
 	cout<<"Please enter the operation expression (enter quit to exit the program): eg: 1+1 Enter"<<endl;
 	char str[MAX];
